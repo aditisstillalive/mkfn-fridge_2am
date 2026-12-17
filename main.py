@@ -16,7 +16,8 @@ CAP = 180
 # Eight drafts, each a different angle. (angle, line)
 CANDIDATES = [
     ("rule-maker caught",
-     "Fourth time I've opened since 2 AM, same 9 minutes staring at the same lasagna, and yes, it's Dad, who made the 'kitchen closes at 9' rule."),
+     # Pass 2: "Update:" reads as a chat post, the glow detail is kept, and the tag ends on the turn.
+     "Update: 4th door opening since 2 AM, nine minutes staring at the same lasagna in my light, and yes, it's Dad, Mr. 'Kitchen closes at 9.'"),
     ("fridge feels used",
      "Opened 4 times since 2 AM, stared at for 11 minutes total, and not one of you has asked how I'm doing."),
     ("cheese hasn't changed",
